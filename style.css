@@ -1,0 +1,141 @@
+/* General Reset & Typography */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #fafafa;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h5 {
+  font-weight: 600;
+  color: #222;
+}
+
+p {
+  color: #555;
+}
+
+/* Navbar */
+.navbar {
+  transition: background-color 0.3s ease;
+}
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+.nav-link {
+  margin-left: 1rem;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #0d6efd;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://i.pinimg.com/1200x/d2/c4/ba/d2c4ba948e19a4d3097be0ce2a9d45eb.jpg') center/cover no-repeat;
+  color: #fff;
+}
+.hero h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+}
+.hero .tagline {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  position: relative;
+  display: inline-block;
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #0d6efd;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* Cards */
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card img {
+  border-radius: 6px 6px 0 0;
+}
+.hover-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.price {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* About & Products Sections */
+.about, .products {
+  background-color: #fff;
+}
+.about p, .products p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+}
+.products p.fw-bold {
+  color: #0d6efd;
+}
+
+/* Order Steps */
+.order-step {
+  background: #fff;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.order-step:hover {
+  transform: scale(1.05);
+  background: #f8f9fa;
+}
+
+/* Contact Form */
+.contact textarea {
+  resize: none;
+}
+.contact button {
+  padding: 0.6rem 1.5rem;
+  font-weight: 500;
+}
+
+/* Payment Options */
+.payment-card {
+  border-radius: 8px;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.payment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+.payment-card img {
+  display: block;
+  margin: auto;
+}
+
+/* Footer */
+footer {
+  background: #0d6efd;
+  color: #fff;
+}
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
